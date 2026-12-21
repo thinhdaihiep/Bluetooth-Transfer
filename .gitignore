@@ -1,0 +1,13 @@
+# .NET build output
+bin/
+obj/
+.dotnet-home/
+
+# Generated self-contained publish artifacts
+publish-click-received/
+publish-selfcontained.rar
+
+# Visual Studio user files
+.vs/
+*.user
+*.suo
